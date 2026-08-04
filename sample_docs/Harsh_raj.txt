@@ -1,0 +1,42 @@
+HARSH RAJ
+New Delhi, India | harsh.r2121@gmail.com | https://linkedin.com/in/harshraj2121 | https://gihub.com/harshraj2121
+
+PROFESSIONAL SUMMARY
+Results-oriented B. Tech CSE'27 student experienced in Full-Stack development and ML technologies. Proficient in building ML models with hands-on experience in MERN Stack and Data Analysis. Experienced in leadership and collaboration in Hackathon. Winner in CodeManthan Hackathon 2025, Finalist In hackNchill Hackathon. Eager to deliver scalable solution that solve real-world application problems
+
+WORK EXPERIENCE
+AI/ML Developer Intern	                                                                                                       June 2026 - Present
+iByte Infomatics Pvt. Ltd | On-Site | Noida, India
+Integrated with Generative AI, Agentic AI, LangChain, LangGraph, n8n workflows, Python, Machine Learning, Deep Learning fundamentals, Prompt Engineering, RAG pipelines, Vector Databases, Embeddings, and REST APIs.
+
+EDUCATION
+Bachelor of Technology (B. Tech) – Computer Science and Engineering				2023-2027
+MERI College of Engineering and Technology, New Delhi, India
+Senior Secondary School										2021-2023
+Pragya Bharti Public School, Gaya, Bihar, India
+Secondary School											2020-2021
+Pragya Bharti Public School, Gaya, Bihar, India
+
+ACHIEVEMENTS & KEY PROJECTS
+Smart India Hackathon 2025 – Winner ( 2nd Position )					Team BrainyBots
+Organized By MERI College
+•	Secured 2nd position among 50 teams, resulting in a 30% increase in user engagement for the Internship Portal by developing a Student-centered internship portal.
+•	Developed a student-centered, digital platform that strengthens the internship process and provides real-world experience with pre-internship training modules
+•	This application features Industry Collaboration, Faculty & Admin Panel with credits Integration System
+AI/ML Prediction Model – Scikit-Learn, TF-IDF, Cosine Similarity
+•	User-Friendly and scalable Prediction Model that can amaze user by predicting the best songs according to the user’s taste.
+•	This model uses Spotify dataset form Kaggle that includes parameters like artists and album name to calculate the TF-IDF and danceability, energy, key combining together for cosine similarity.
+Photogram Realtime chat application – MERN (Socket.io, Cloudinary) 
+•	Realtime chat application and a social media platform to connect and share your ideas to the world. This app allows you to a complete package of the social media application including your reactions.
+•	You can create post and share your thoughts to the world
+
+TECHNICAL SKILLS
+Languages: Python, Java, JavaScript, HTML5, CSS3
+Frameworks: React.js, Node.js, Express.js, Framer Motion 
+AI/ML: Machine learning, Scikit-learn, numPy, Pandas, matplotlib, seaborn
+Web Tech: RESTful APIs, Responsive Design
+Tools: Git, GitHub, Postman, VS code, Google Collab | DataBases: MySQL, MongoDB
+
+POSITIONS OF RESPONSIBILITY
+•	Team Lead in Hackathons
+•	Hackathon Winner (2nd) and Finalist (Top 10)
